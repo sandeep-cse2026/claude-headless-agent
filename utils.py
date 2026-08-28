@@ -7,3 +7,7 @@ def calculate_average(numbers):
 
 def get_user_name(user):
     return user["name"].upper()
+
+
+def hello(name="world"):
+    return f"Hello, {name}!"
